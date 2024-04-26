@@ -23,7 +23,7 @@ The goal of this repository is to **_create exhibits related to Robotics and AI_
 The work has **_not yet started_**.
 
 ## Remaining Work:
-**_Almost everything_** is yet to be finished.
+**_Everything_** is yet to be finished.
 
 ## Content for Making Charts:
 **_Will be posted very soon_** as and when we start our work.
