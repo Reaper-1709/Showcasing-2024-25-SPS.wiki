@@ -19,11 +19,16 @@ The goal of this repository is to **_create exhibits related to Robotics and AI_
    
 2. **A Mood-Based Lighting System.**
 
-## Progress:
-The work has **_not yet started_**.
+## Progress (As of 22/05/2024):
+- The base emotion detection model backend is nearly ready.
+- The flask web server is WIP.
+- Arduino lighting code is there, but untested as of yet.
 
-## Remaining Work:
-**_Everything_** is yet to be finished.
+## Remaining Work (As of 22/05/2024):
+- Rough edges and bugs to be fixed.
+- Song suggestion system.
+- Making the web server fully functional.
+- (maybe) Improving accuracy of FER model.
 
 ## Content for Making Charts:
 Note:
