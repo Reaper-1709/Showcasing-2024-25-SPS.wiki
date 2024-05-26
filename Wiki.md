@@ -15,20 +15,17 @@ The goal of this repository is to **_create exhibits related to Robotics and AI_
    - A Display (or laptop screen) that:
      - Turns on when you smile (or show a positive emotion).
      - Displays your current emotion using an emoji.
-     - Side-panel recommends songs and movies based on your mood.
+     - Side-panel recommends songs and movies based on your mood. (maybe not?)
    
 2. **A Mood-Based Lighting System.**
 
-## Progress (As of 22/05/2024):
-- The base emotion detection model backend is nearly ready.
-- The flask web server is WIP.
+## Progress (As of 26/05/2024):
+- The base emotion detection model is functional and fairly accurate.
+- The flask web server and REST API are complete.
 - Arduino lighting code is there, but untested as of yet.
 
-## Remaining Work (As of 22/05/2024):
-- Rough edges and bugs to be fixed.
-- Song suggestion system.
-- Making the web server fully functional.
-- (maybe) Improving accuracy of FER model.
+## Remaining Work (As of 25/05/2024):
+- Song suggestion system (maybe not?).
 
 ## Content for Making Charts:
 Note:
